@@ -20,19 +20,23 @@ export default async function LandingPage({
   const t = await getTranslations('landing');
 
   // Fetch showcases data server-side for faster initial render
-  const rawShowcases = await getLatestShowcases({
-    excludeTags: 'hairstyles',
-    sortOrder: 'desc',
-    limit: 20,
-    type: 'image',
-  });
-
-  const initialShowcases = rawShowcases
-    .filter((item) => item.image) // Only items with images
-    .map((item) => ({
-      ...item,
-      createdAt: item.createdAt.toISOString(),
-    }));
+  let initialShowcases: any[] = [];
+  try {
+    const rawShowcases = await getLatestShowcases({
+      excludeTags: 'hairstyles',
+      sortOrder: 'desc',
+      limit: 20,
+      type: 'image',
+    });
+    initialShowcases = rawShowcases
+      .filter((item) => item.image)
+      .map((item) => ({
+        ...item,
+        createdAt: item.createdAt.toISOString(),
+      }));
+  } catch (e) {
+    // Database not available, continue with empty showcases
+  }
 
   const showSections = [
     'hero',

@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 import { getTranslations } from 'next-intl/server';
 
+import { envConfigs } from '@/config';
 import { getThemeLayout } from '@/core/theme';
 import { LocaleDetector, TopBanner } from '@/shared/blocks/common';
 import {
@@ -23,8 +24,31 @@ export default async function LandingLayout({
   const header: HeaderType = t.raw('header');
   const footer: FooterType = t.raw('footer');
 
+  const appName = envConfigs.app_name || 'MAI Image';
+  const appUrl = envConfigs.app_url || '';
+  const appDescription = envConfigs.app_description || '';
+
+  const softwareAppJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: appName,
+    url: appUrl,
+    description: appDescription,
+    applicationCategory: 'MultimediaApplication',
+    operatingSystem: 'Web',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+    },
+  };
+
   return (
     <Layout header={header} footer={footer}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareAppJsonLd) }}
+      />
       <LocaleDetector />
       {header.topbanner && header.topbanner.text && (
         <TopBanner
