@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "title": "MAI Image Prompts Library",
+    "description": "Inspiring AI generation prompts for images and videos"
+  },
+  "image_metadata": {
+    "title": "AI Image Prompts",
+    "description": "Inspiring text-to-image prompts powered by MAI Image"
+  },
+  "video_metadata": {
+    "title": "AI Video Prompts",
+    "description": "Creative text-to-video prompts powered by MAI Image"
+  },
+  "ui": {
+    "create_similar": "Create Similar",
+    "loading": "Loading...",
+    "no_showcases": "No prompts found",
+    "load_more": "Load More"
+  },
+  "showcases-flow": {
+    "id": "showcases",
+    "sr_only_title": "Showcases",
+    "title": "MAI Image Prompts",
+    "description": "Representative editing and generation cases powered by MAI Image",
+    "items": [
+      {
+        "title": "Vertical fisheye selfie",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/1.jpeg",
+          "alt": "AI SaaS Showcase 1"
+        },
+        "prompt": "vertical-fisheye-selfie"
+      },
+      {
+        "title": "AI SaaS Showcase 2",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/2.jpeg",
+          "alt": "AI SaaS Showcase 2"
+        },
+        "prompt": "3d-digital-human-comics"
+      },
+      {
+        "title": "AI SaaS Showcase 3",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/3.jpeg",
+          "alt": "AI SaaS Showcase 3"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 4",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/4.jpeg",
+          "alt": "AI SaaS Showcase 4"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 5",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/5.jpeg",
+          "alt": "AI SaaS Showcase 5"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 6",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/6.jpeg",
+          "alt": "AI SaaS Showcase 6"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 7",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/7.jpeg",
+          "alt": "AI SaaS Showcase 7"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 8",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/8.jpeg",
+          "alt": "AI SaaS Showcase 8"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 9",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/9.jpeg",
+          "alt": "AI SaaS Showcase 9"
+        }
+      },
+      {
+        "title": "AI SaaS Showcase 10",
+        "description": "AI SaaS Showcase",
+        "image": {
+          "src": "/imgs/showcases/10.jpeg",
+          "alt": "AI SaaS Showcase 10"
+        }
+      }
+    ]
+  },
+  "page": {
+    "title": "Prompts",
+    "sections": {
+      "showcases": {
+        "id": "showcases",
+        "title": "AI SaaS Startups built with MAI Image",
+        "description": "Easy to use and fast to ship.",
+        "groups": [
+          {
+            "name": "all",
+            "title": "All"
+          },
+          {
+            "name": "ai-chatbot",
+            "title": "AI Chatbot"
+          },
+          {
+            "name": "ai-image",
+            "title": "AI Image"
+          },
+          {
+            "name": "ai-video",
+            "title": "AI Video"
+          },
+          {
+            "name": "ai-audio",
+            "title": "AI Audio"
+          },
+          {
+            "name": "ai-music",
+            "title": "AI Music"
+          },
+          {
+            "name": "ai-coding",
+            "title": "AI Coding"
+          },
+          {
+            "name": "other",
+            "title": "Other"
+          }
+        ],
+        "items": []
+      }
+    }
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "MAI Image",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "MAI Image"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "AI 图片生成器",
+          "url": "/ai-image-generator",
+          "icon": "Image"
+        },
+        {
+          "title": "作品展示",
+          "url": "/showcases?type=image",
+          "icon": "LayoutGrid"
+        },
+        {
+          "title": "价格",
+          "url": "/pricing",
+          "icon": "DollarSign"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "账单",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        },
+        {
+          "title": "活动",
+          "url": "/activity",
+          "icon": "Activity"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": false
+  },
+  "hero": {
+    "id": "hero",
+    "title": "MAI Image 2 Efficient — 在线 AI 图片生成器",
+    "description": "使用 MAI Image 2 生成精美图片，高效的 AI 图片模型。文生图、图生图，免费体验。",
+    "buttons": [
+      {
+        "title": "免费体验 MAI Image 2",
+        "icon": "Sparkles",
+        "url": "/ai-image-generator",
+        "target": "_self",
+        "variant": "default",
+        "size": "lg"
+      },
+      {
+        "title": "查看作品",
+        "icon": "LayoutGrid",
+        "url": "/showcases?type=image",
+        "target": "_self",
+        "variant": "outline",
+        "size": "lg"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "show_hero_input": false,
+    "show_bg_spline": false,
+    "highlight_text": "MAI Image 2 Efficient",
+    "background_image": {
+      "src": "/imgs/bg/girl.jpeg",
+      "alt": "MAI Image 2 AI 生成图片"
+    }
+  },
+  "showcases-flow": {
+    "id": "showcases",
+    "title": "看看 MAI Image 2 能创造什么",
+    "description": "浏览社区中 AI 生成的图片。每张图片都由简单的文字提示或参考照片创建。",
+    "items": []
+  },
+  "logos": {
+    "id": "logos",
+    "hidden": true
+  },
+  "showcase": {
+    "id": "showcase",
+    "hidden": true
+  },
+  "introduce": {
+    "id": "introduce",
+    "hidden": true
+  },
+  "benefits": {
+    "id": "benefits",
+    "block": "features-list",
+    "title": "为什么选择 MAI Image 2 Efficient？",
+    "description": "速度、质量与创作自由兼得，无需任何复杂操作。",
+    "items": [
+      {
+        "title": "极速生成",
+        "description": "平均 10 秒内完成图片生成，无需焦虑等待。",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "文生图",
+        "description": "用自然语言描述任何场景，即刻生成精美图片。",
+        "icon": "RiMagicLine"
+      },
+      {
+        "title": "图生图",
+        "description": "上传参考照片，通过简单提示词进行创意变换。",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "商业授权",
+        "description": "所有生成图片均可商用，无水印。",
+        "icon": "RiShieldCheckLine"
+      },
+      {
+        "title": "卓越画质",
+        "description": "高分辨率输出，细节丰富，画面自然真实。",
+        "icon": "RiUserStarLine"
+      },
+      {
+        "title": "在线即用",
+        "description": "无需下载安装，直接在浏览器中生成图片。",
+        "icon": "RiGlobalLine"
+      }
+    ]
+  },
+  "usage": {
+    "id": "usage",
+    "block": "features-step",
+    "label": "使用步骤",
+    "title": "4 步轻松生成图片",
+    "description": "MAI Image 2 让你从创意到成品的路径最短。",
+    "items": [
+      {
+        "title": "选择模式",
+        "description": "选择文生图创建新图片，或图生图变换已有照片。",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "输入提示词",
+        "description": "用自然语言输入描述，或上传参考图片作为起点。",
+        "icon": "RiEditLine"
+      },
+      {
+        "title": "点击生成",
+        "description": "点击生成按钮，等待几秒钟让 MAI Image 2 完成创作。",
+        "icon": "RiCpuLine"
+      },
+      {
+        "title": "下载图片",
+        "description": "高质量图片已就绪，下载全分辨率、无水印的成品。",
+        "icon": "RiDownloadLine"
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "MAI Image 2 Efficient 核心功能",
+    "description": "专业级 AI 图片生成，简洁高效的使用体验。",
+    "items": [
+      {
+        "title": "文生图",
+        "description": "通过文字描述生成图片，用自然语言即可创作，无需学习提示词工程。",
+        "icon": "RiMagicLine"
+      },
+      {
+        "title": "图生图",
+        "description": "上传任意照片，通过文字指令进行创意改造和变体生成。",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "极速生成",
+        "description": "高效 AI 模型驱动，大多数图片在数秒内即可完成。",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "高分辨率",
+        "description": "输出无损高分辨率图片，适用于打印和商业用途。",
+        "icon": "RiImage2Line"
+      },
+      {
+        "title": "自然语言编辑",
+        "description": "用对话式提示词编辑照片——描述你想要的变化即可。",
+        "icon": "RiChat3Line"
+      },
+      {
+        "title": "商业可用",
+        "description": "所有生成图片包含完整商业使用权，无水印。",
+        "icon": "RiShieldCheckLine"
+      }
+    ]
+  },
+  "stats": {
+    "id": "stats",
+    "hidden": true
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "hidden": true
+  },
+  "subscribe": {
+    "id": "subscribe",
+    "hidden": true
+  },
+  "faq": {
+    "id": "faq",
+    "label": "常见问题",
+    "title": "常见问题解答",
+    "description": "关于 MAI Image 2 的一切。还有疑问？请通过邮件联系我们。",
+    "items": [
+      {
+        "title": "什么是 MAI Image 2 Efficient？",
+        "description": "MAI Image 2 Efficient 是一个 AI 图片生成平台，可以通过文字描述创建精美图片，或使用图生图技术变换现有照片。"
+      },
+      {
+        "title": "如何免费在线使用 MAI Image 2？",
+        "description": "注册免费账户即可获得体验积分。选择文生图或图生图模式，输入提示词，点击生成即可。无需下载任何软件。"
+      },
+      {
+        "title": "MAI Image 2 和其他 AI 图片生成器有什么区别？",
+        "description": "MAI Image 2 Efficient 针对速度和质量进行了优化，比大多数同类产品更快地生成高分辨率图片，同时保持卓越的视觉品质。"
+      },
+      {
+        "title": "MAI Image 2 生成的图片可以商用吗？",
+        "description": "可以。MAI Image 2 生成的所有图片均包含完整商业使用权，无水印交付。"
+      },
+      {
+        "title": "MAI Image 2 和 DALL-E 相比效率如何？",
+        "description": "MAI Image 2 Efficient 在不牺牲质量的前提下追求极致速度，大多数图片在 10 秒内生成，是目前最快的在线 AI 图片生成器之一。"
+      },
+      {
+        "title": "MAI Image 2 支持哪些图片格式？",
+        "description": "MAI Image 2 输出 PNG 和 JPEG 格式图片。图生图模式支持上传 JPG、PNG 和 HEIC 格式的参考图片。"
+      },
+      {
+        "title": "免费可以生成多少张图片？",
+        "description": "新用户注册即获赠体验积分。Lite 套餐每月包含 500 积分（约 125 张图片），也可按需购买额外积分。"
+      },
+      {
+        "title": "MAI Image 2 支持图生图编辑吗？",
+        "description": "支持。上传任意照片，用自然语言描述你想要的变化，MAI Image 2 会在保持原始构图的同时进行变换。"
+      },
+      {
+        "title": "MAI Image 2 Efficient 输出什么分辨率？",
+        "description": "MAI Image 2 生成高分辨率图片，适用于数字用途和打印。输出分辨率取决于所选模型和设置。"
+      },
+      {
+        "title": "MAI Image 2 比 Stable Diffusion 好用吗？",
+        "description": "MAI Image 2 Efficient 提供流畅的在线体验，无需任何安装配置，而 Stable Diffusion 通常需要本地安装和技术知识。MAI Image 2 专注于易用性和生成速度。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "开始使用 MAI Image 2 生成图片",
+    "description": "加入创作者行列，使用 MAI Image 2 Efficient 将创意变为现实。无需设计技能。",
+    "buttons": [
+      {
+        "title": "免费体验 MAI Image 2",
+        "url": "/ai-image-generator",
+        "target": "_self",
+        "icon": "Sparkles"
+      }
+    ],
+    "className": "bg-muted"
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "MAI Image",
+      "description": "MAI Image 2 Efficient — 快速、免费的在线 AI 图片生成器。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "MAI Image"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "产品",
+          "children": [
+            {
+              "title": "AI 图片生成器",
+              "url": "/ai-image-generator",
+              "target": "_self"
+            },
+            {
+              "title": "作品展示",
+              "url": "/showcases?type=image",
+              "target": "_self"
+            },
+            {
+              "title": "价格",
+              "url": "/pricing",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "邮箱",
+          "icon": "Mail",
+          "url": "mailto:support@mai-image.ai",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": false
+  }
+}

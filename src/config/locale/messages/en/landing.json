@@ -1,0 +1,341 @@
+{
+  "header": {
+    "id": "header",
+    "brand": {
+      "title": "MAI Image",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "MAI Image"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "AI Image Generator",
+          "url": "/ai-image-generator",
+          "icon": "Image"
+        },
+        {
+          "title": "Showcases",
+          "url": "/showcases?type=image",
+          "icon": "LayoutGrid"
+        },
+        {
+          "title": "Pricing",
+          "url": "/pricing",
+          "icon": "DollarSign"
+        }
+      ]
+    },
+    "buttons": [],
+    "user_nav": {
+      "show_name": true,
+      "show_credits": true,
+      "show_sign_out": true,
+      "items": [
+        {
+          "title": "Billing",
+          "url": "/settings/billing",
+          "icon": "CreditCard"
+        },
+        {
+          "title": "Activity",
+          "url": "/activity",
+          "icon": "Activity"
+        }
+      ]
+    },
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": false
+  },
+  "hero": {
+    "id": "hero",
+    "title": "MAI Image 2 Efficient — AI Image Generator Online",
+    "description": "Generate stunning images with MAI Image 2, the most efficient AI image model. Text to image and image to image, free to try.",
+    "buttons": [
+      {
+        "title": "Try MAI Image 2 Free",
+        "icon": "Sparkles",
+        "url": "/ai-image-generator",
+        "target": "_self",
+        "variant": "default",
+        "size": "lg"
+      },
+      {
+        "title": "View Showcases",
+        "icon": "LayoutGrid",
+        "url": "/showcases?type=image",
+        "target": "_self",
+        "variant": "outline",
+        "size": "lg"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "show_hero_input": false,
+    "show_bg_spline": false,
+    "highlight_text": "MAI Image 2 Efficient",
+    "background_image": {
+      "src": "/imgs/bg/girl.jpeg",
+      "alt": "MAI Image 2 AI generated image"
+    }
+  },
+  "showcases-flow": {
+    "id": "showcases",
+    "title": "See What MAI Image 2 Creates",
+    "description": "Browse AI-generated images from our community. Every image was created with a simple text prompt or a reference photo.",
+    "items": []
+  },
+  "logos": {
+    "id": "logos",
+    "hidden": true
+  },
+  "showcase": {
+    "id": "showcase",
+    "hidden": true
+  },
+  "introduce": {
+    "id": "introduce",
+    "hidden": true
+  },
+  "benefits": {
+    "id": "benefits",
+    "block": "features-list",
+    "title": "Why Choose MAI Image 2 Efficient?",
+    "description": "Built for speed, quality, and creative freedom — without the complexity.",
+    "items": [
+      {
+        "title": "Blazing Fast Generation",
+        "description": "Average image ready in under 10 seconds. No queue anxiety.",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "Text to Image",
+        "description": "Describe anything in natural language and watch it materialize into a stunning image.",
+        "icon": "RiMagicLine"
+      },
+      {
+        "title": "Image to Image",
+        "description": "Upload a reference photo and transform it with a simple prompt.",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "Commercial License",
+        "description": "All generated images are yours to use commercially, no watermarks.",
+        "icon": "RiShieldCheckLine"
+      },
+      {
+        "title": "Superior Quality Output",
+        "description": "High-resolution images with stunning detail and natural aesthetics.",
+        "icon": "RiUserStarLine"
+      },
+      {
+        "title": "Easy to Use Online",
+        "description": "No installation required. Generate images directly in your browser.",
+        "icon": "RiGlobalLine"
+      }
+    ]
+  },
+  "usage": {
+    "id": "usage",
+    "block": "features-step",
+    "label": "HOW IT WORKS",
+    "title": "From Idea to Image in 4 Simple Steps",
+    "description": "MAI Image 2 is designed to be the fastest path from your imagination to a finished image.",
+    "items": [
+      {
+        "title": "Choose Your Mode",
+        "description": "Select text-to-image for new creations or image-to-image to transform a photo.",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "Enter Your Prompt",
+        "description": "Type a prompt in plain language or upload a reference image as a starting point.",
+        "icon": "RiEditLine"
+      },
+      {
+        "title": "Click Generate",
+        "description": "Hit the generate button and wait a few seconds for MAI Image 2 to work its magic.",
+        "icon": "RiCpuLine"
+      },
+      {
+        "title": "Download Your Image",
+        "description": "Your high-quality image is ready. Download in full resolution, watermark-free.",
+        "icon": "RiDownloadLine"
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "MAI Image 2 Efficient Features",
+    "description": "Professional-grade AI image generation packed into a clean, fast interface.",
+    "items": [
+      {
+        "title": "Text to Image",
+        "description": "Generate images from text descriptions. Write in plain English — no prompt engineering required.",
+        "icon": "RiMagicLine"
+      },
+      {
+        "title": "Image to Image",
+        "description": "Upload any photo and reshape it with a text instruction for creative variations.",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "Fast Generation",
+        "description": "Powered by efficient AI models. Most images are ready within seconds.",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "High Resolution",
+        "description": "Download lossless high-resolution images ready for print or commercial use.",
+        "icon": "RiImage2Line"
+      },
+      {
+        "title": "Natural Language Editing",
+        "description": "Edit any photo with conversational prompts — describe the change you want.",
+        "icon": "RiChat3Line"
+      },
+      {
+        "title": "Commercial Use",
+        "description": "All generated images include full commercial rights with no watermarks.",
+        "icon": "RiShieldCheckLine"
+      }
+    ]
+  },
+  "stats": {
+    "id": "stats",
+    "hidden": true
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "hidden": true
+  },
+  "subscribe": {
+    "id": "subscribe",
+    "hidden": true
+  },
+  "faq": {
+    "id": "faq",
+    "label": "FAQ",
+    "title": "Frequently Asked Questions",
+    "description": "Everything you need to know about MAI Image 2. Still have questions? Contact us via email.",
+    "items": [
+      {
+        "title": "What is MAI Image 2 Efficient?",
+        "description": "MAI Image 2 Efficient is an AI-powered image generation platform that lets you create stunning images from text descriptions or transform existing photos using image-to-image technology powered by the MAI Image 2 model."
+      },
+      {
+        "title": "How to use MAI Image 2 online for free?",
+        "description": "Simply sign up for a free account to get started with complimentary credits. Choose text-to-image or image-to-image mode, enter your prompt, and click generate. No software download required."
+      },
+      {
+        "title": "What is the difference between MAI Image 2 and other AI image generators?",
+        "description": "MAI Image 2 Efficient is optimized for speed and quality. It generates high-resolution images faster than most alternatives while maintaining superior visual quality and natural aesthetics."
+      },
+      {
+        "title": "Can I use MAI Image 2 for commercial projects?",
+        "description": "Yes. All images generated on MAI Image 2 include full commercial use rights and are delivered watermark-free. You own the images you create."
+      },
+      {
+        "title": "How efficient is MAI Image 2 compared to DALL-E?",
+        "description": "MAI Image 2 Efficient is designed for speed without sacrificing quality. Most images are generated in under 10 seconds, making it one of the fastest AI image generators available online."
+      },
+      {
+        "title": "What image formats does MAI Image 2 support?",
+        "description": "MAI Image 2 outputs images in standard formats including PNG and JPEG. For image-to-image mode, you can upload JPG, PNG, and HEIC files as reference images."
+      },
+      {
+        "title": "How many images can I generate with MAI Image 2 for free?",
+        "description": "New users receive complimentary credits upon registration. The Lite plan includes 500 credits per month (approximately 125 images). Additional credits can be purchased as needed."
+      },
+      {
+        "title": "Does MAI Image 2 support image-to-image editing?",
+        "description": "Yes. Upload any photo and describe the changes you want in plain language. MAI Image 2 will transform your image while preserving the original composition and style you specify."
+      },
+      {
+        "title": "What resolution does MAI Image 2 Efficient output?",
+        "description": "MAI Image 2 generates high-resolution images suitable for both digital use and printing. Output resolution depends on the selected model and settings."
+      },
+      {
+        "title": "Is MAI Image 2 better than Stable Diffusion?",
+        "description": "MAI Image 2 Efficient offers a streamlined online experience with no setup required, whereas Stable Diffusion typically requires local installation and technical knowledge. MAI Image 2 focuses on ease of use and generation speed."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Start Generating Images with MAI Image 2",
+    "description": "Join creators using MAI Image 2 Efficient to bring their ideas to life. No design skills required.",
+    "buttons": [
+      {
+        "title": "Try MAI Image 2 Free",
+        "url": "/ai-image-generator",
+        "target": "_self",
+        "icon": "Sparkles"
+      }
+    ],
+    "className": "bg-muted"
+  },
+  "footer": {
+    "id": "footer",
+    "brand": {
+      "title": "MAI Image",
+      "description": "MAI Image 2 Efficient — the fast, free online AI image generator.",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "MAI Image"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Product",
+          "children": [
+            {
+              "title": "AI Image Generator",
+              "url": "/ai-image-generator",
+              "target": "_self"
+            },
+            {
+              "title": "Showcases",
+              "url": "/showcases?type=image",
+              "target": "_self"
+            },
+            {
+              "title": "Pricing",
+              "url": "/pricing",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "Email",
+          "icon": "Mail",
+          "url": "mailto:support@mai-image.ai",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    },
+    "show_theme": true,
+    "show_locale": false
+  }
+}

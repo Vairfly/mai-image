@@ -1,0 +1,277 @@
+{
+  "metadata": {
+    "title": "MAI Image 价格 — AI 图片生成方案",
+    "description": "选择最适合您的 MAI Image AI 图片生成方案。"
+  },
+  "messages": {
+    "current_plan": "当前方案",
+    "processing": "处理中",
+    "checkout": {
+      "product_id_required": "产品 ID 必填",
+      "pricing_item_not_found": "未找到定价项",
+      "invalid_pricing_item": "无效的定价项",
+      "no_auth": "未登录，请先登录",
+      "no_payment_provider": "未配置支付提供商",
+      "payment_provider_not_supported": "当前货币不支持支付提供商 {provider}",
+      "invalid_checkout_price": "无效的结账价格",
+      "checkout_failed": "结账失败：{message}"
+    }
+  },
+  "page": {
+    "title": "释放您的无限创意",
+    "sections": {
+      "pricing": {
+        "id": "pricing",
+        "sr_only_title": "MAI Image 价格方案",
+        "title": "释放您的无限创意",
+        "description": "选择最适合您的 MAI Image AI 图片生成方案。所有方案均包含访问 MAI Image 2 先进生成技术的权限。",
+        "groups": [
+          {
+            "name": "monthly",
+            "title": "月付",
+            "is_featured": true
+          },
+          {
+            "name": "yearly",
+            "title": "年付",
+            "label": "最高节省 30%"
+          },
+          {
+            "name": "one-time",
+            "title": "按需付费"
+          }
+        ],
+        "items": [
+          {
+            "title": "基础版 (Lite)",
+            "description": "适用于探索 AI 生成的初学者和日常内容创作者",
+            "features_title": "包含内容",
+            "features": [
+              "500 积分 /月 (≈ 50 个视频 / 125 张图片)",
+              "MAI Image AI 模型",
+              "MAI Image 图片生成模型",
+              "文生图 & 图生图",
+              "快速生成模式",
+              "无水印生成",
+              "支持商业用途"
+            ],
+            "interval": "month",
+            "amount": 1400,
+            "currency": "USD",
+            "price": "$14",
+            "unit": "/ 月",
+            "is_featured": false,
+            "tip": "每月扣费 $14 USD",
+            "button": {
+              "title": "立即订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "lite_monthly",
+            "product_name": "基础版方案 (月付)",
+            "credits": 500,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "基础版"
+          },
+          {
+            "title": "专业版 (Pro)",
+            "description": "适用于需要更高质量输出和更高生产能力的创作者",
+            "label": "最受欢迎",
+            "features_title": "包含内容",
+            "features": [
+              "1500 积分 /月 (≈ 150 个视频 / 375 张图片)",
+              "包含基础版所有功能",
+              "风格与角色一致性",
+              "优先生成队列",
+              "私密创作模式",
+              "新功能优先体验",
+              "高级邮件支持"
+            ],
+            "interval": "month",
+            "amount": 3500,
+            "currency": "USD",
+            "price": "$35",
+            "unit": "/ 月",
+            "is_featured": true,
+            "tip": "每月扣费 $35 USD",
+            "button": {
+              "title": "立即订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "pro_monthly",
+            "product_name": "专业版方案 (月付)",
+            "credits": 1500,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "专业版"
+          },
+          {
+            "title": "旗舰版 (Premium)",
+            "description": "适用于需要最高效率和价值的大规模专业用户",
+            "features_title": "包含内容",
+            "features": [
+              "7000 积分 /月 (≈ 700 个视频 / 1750 张图片)",
+              "包含专业版所有功能",
+              "最高质量生成参数",
+              "最高并行生成数量",
+              "专属客户经理",
+              "自定义模型微调",
+              "24/7 VIP 优先支持"
+            ],
+            "interval": "month",
+            "amount": 15900,
+            "currency": "USD",
+            "price": "$159",
+            "unit": "/ 月",
+            "is_featured": false,
+            "tip": "每月扣费 $159 USD",
+            "button": {
+              "title": "立即订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium_monthly",
+            "product_name": "旗舰版方案 (月付)",
+            "credits": 7000,
+            "valid_days": 30,
+            "group": "monthly",
+            "plan_name": "旗舰版"
+          },
+          {
+            "title": "基础版 (Lite)",
+            "description": "适用于探索 AI 生成的初学者和日常内容创作者",
+            "features_title": "包含内容",
+            "features": [
+              "500 积分 /月 (≈ 50 个视频 / 125 张图片)",
+              "MAI Image AI 模型",
+              "MAI Image 图片生成模型",
+              "文生图 & 图生图",
+              "快速生成模式",
+              "无水印生成",
+              "支持商业用途"
+            ],
+            "interval": "year",
+            "amount": 12000,
+            "currency": "USD",
+            "price": "$120",
+            "original_price": "$168",
+            "unit": "/ 年",
+            "is_featured": false,
+            "tip": "每年扣费 $120 USD",
+            "button": {
+              "title": "立即订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "lite_yearly",
+            "product_name": "基础版方案 (年付)",
+            "credits": 6000,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "基础版"
+          },
+          {
+            "title": "专业版 (Pro)",
+            "description": "适用于需要更高质量输出和更高生产能力的创作者",
+            "label": "超值推荐",
+            "features_title": "包含内容",
+            "features": [
+              "1500 积分 /月 (≈ 150 个视频 / 375 张图片)",
+              "包含基础版所有功能",
+              "风格与角色一致性",
+              "优先生成队列",
+              "私密创作模式",
+              "新功能优先体验",
+              "高级邮件支持"
+            ],
+            "interval": "year",
+            "amount": 30000,
+            "currency": "USD",
+            "price": "$300",
+            "original_price": "$420",
+            "unit": "/ 年",
+            "is_featured": true,
+            "tip": "每年扣费 $300 USD",
+            "button": {
+              "title": "立即订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "pro_yearly",
+            "product_name": "专业版方案 (年付)",
+            "credits": 18000,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "专业版"
+          },
+          {
+            "title": "旗舰版 (Premium)",
+            "description": "适用于需要最高效率和价值的大规模专业用户",
+            "features_title": "包含内容",
+            "features": [
+              "7000 积分 /月 (≈ 700 个视频 / 1750 张图片)",
+              "包含专业版所有功能",
+              "最高质量生成参数",
+              "最高并行生成数量",
+              "专属客户经理",
+              "自定义模型微调",
+              "24/7 VIP 优先支持"
+            ],
+            "interval": "year",
+            "amount": 142800,
+            "currency": "USD",
+            "price": "$1428",
+            "original_price": "$1908",
+            "unit": "/ 年",
+            "is_featured": false,
+            "tip": "每年扣费 $1428 USD",
+            "button": {
+              "title": "立即订阅",
+              "url": "/#pricing",
+              "icon": "RiFlashlightFill"
+            },
+            "product_id": "premium_yearly",
+            "product_name": "旗舰版方案 (年付)",
+            "credits": 84000,
+            "valid_days": 365,
+            "group": "yearly",
+            "plan_name": "旗舰版"
+          },
+          {
+            "title": "积分包",
+            "description": "无需订阅，随时按需充值。",
+            "features_title": "包含内容",
+            "features": [
+              "1000 积分，永久有效",
+              "一次性支付",
+              "MAI Image AI 模型",
+              "MAI Image 图片生成模型",
+              "支持商业用途",
+              "按需多次购买"
+            ],
+            "interval": "one-time",
+            "amount": 4900,
+            "currency": "USD",
+            "price": "$49",
+            "original_price": "$59",
+            "unit": "/ 1000 积分",
+            "is_featured": false,
+            "tip": "一次性支付",
+            "button": {
+              "title": "立即购买",
+              "url": "/#pricing",
+              "icon": "RiBankCardLine"
+            },
+            "product_id": "credits_pack_large",
+            "product_name": "大额积分包",
+            "credits": 1000,
+            "valid_days": 3650,
+            "group": "one-time"
+          }
+        ]
+      }
+    }
+  }
+}

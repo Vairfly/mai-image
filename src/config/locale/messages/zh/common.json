@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "title": "MAI Image 2 Efficient - 免费在线 AI 图片生成器",
+    "description": "免费使用 MAI Image 2 Efficient 在线生成图片。通过文字描述生成图片或编辑照片，无需下载。",
+    "keywords": "MAI-Image-2-Efficient, MAI Image 2, AI图片生成器, 文生图, 图生图, 免费AI绘画"
+  },
+  "sign": {
+    "sign_in_title": "登录",
+    "sign_in_description": "登录到您的账户",
+    "sign_up_title": "注册",
+    "sign_up_description": "创建一个新账户",
+    "email_title": "邮箱",
+    "email_placeholder": "请输入您的邮箱",
+    "password_title": "密码",
+    "password_placeholder": "请输入您的密码",
+    "forgot_password": "忘记密码？",
+    "or": "或",
+    "continue": "继续",
+    "no_account": "还没有账户？",
+    "already_have_account": "已经有一个账户？",
+    "email_sign_in": "使用邮箱登录",
+    "google_sign_in_title": "使用 Google 登录",
+    "github_sign_in_title": "使用 GitHub 登录",
+    "close_title": "关闭",
+    "cancel_title": "取消",
+    "sign_out_title": "登出",
+    "billing_title": "账单",
+    "name_title": "姓名",
+    "name_placeholder": "请输入您的姓名",
+    "email_verification_hint": "请输入可正常接收邮件的邮箱。注册后需完成邮箱验证才能正常使用。",
+    "admin_title": "管理后台",
+    "credits_title": "积分: {credits}",
+    "verify_email_sent": "验证邮件已发送，请前往邮箱完成验证。",
+    "verify_email_required": "请先完成邮箱验证后再登录。",
+    "resend_verification": "重新发送验证邮件",
+    "resend_verification_sent": "验证邮件已重新发送，请查收。",
+    "verify_email_page_title": "请查收邮件",
+    "verify_email_page_description": "继续操作前，请点击发送到以下邮箱的验证链接：",
+    "verify_email_continue": "继续",
+    "verify_email_tip": "完成验证后，请点击「继续」按钮。",
+    "verify_email_not_verified_yet": "尚未完成验证，请先前往邮箱点击验证链接。",
+    "verify_email_account_mismatch": "当前已登录 {current}，本页面等待 {expected} 的验证结果。",
+    "resend_verification_countdown": "重新发送验证邮件（{seconds}秒）",
+    "resend_verification_wait": "请等待 {seconds} 秒后再重新发送。",
+    "back_to_sign_in": "返回登录"
+  },
+  "payment": {
+    "choose_payment_method": "选择支付方式",
+    "choose_payment_method_description": "",
+    "cancel_title": "取消"
+  },
+  "locale_detector": {
+    "title": "检测到浏览器语言是: {locale}，是否切换？",
+    "switch_to": "切换到{locale}"
+  },
+  "showcase": {
+    "click_to_use_prompt": "点击复制提示词",
+    "prompt_copied": "已复制",
+    "go_to_previous_video": "查看上一个视频",
+    "go_to_next_video": "查看下一个视频",
+    "go_to_previous_example": "查看上一个示例",
+    "go_to_next_example": "查看下一个示例",
+    "original_image": "原始图片",
+    "no_image": "无图片",
+    "prompt": "提示词",
+    "video": "视频",
+    "no_items": "暂无相关内容",
+    "no_preview": "无预览"
+  },
+  "feedback": {
+    "title": "反馈",
+    "description": "我们很想听听您的想法！",
+    "placeholder": "告诉我们您的想法...",
+    "rating_label": "您给这次体验打几分？",
+    "submit": "提交",
+    "submitting": "提交中...",
+    "error_empty": "请输入您的反馈内容",
+    "error_sign_in": "请先登录",
+    "error_failed": "提交失败",
+    "success": "感谢您的反馈！"
+  },
+  "messages": {
+    "invalid_params": "参数无效",
+    "no_auth": "未登录，请先登录",
+    "no_permission": "没有权限",
+    "not_found": "未找到",
+    "failed": "操作失败",
+    "success": "操作成功"
+  }
+}
